@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>EasyTest Fixture</title>
+  </head>
+  <body>
+    <h1 id="heading">Sample Form</h1>
+    <form id="login-form">
+      <label for="username">Username</label>
+      <input id="username" name="username" type="text" />
+
+      <label for="country">Country</label>
+      <select id="country" name="country">
+        <option value="">Select a country</option>
+        <option value="us">United States</option>
+        <option value="ca">Canada</option>
+      </select>
+
+      <button id="submit-button" type="button">Submit</button>
+    </form>
+
+    <div id="success-message" style="display: none">Success</div>
+
+    <script>
+      document.getElementById("submit-button").addEventListener("click", () => {
+        document.getElementById("success-message").style.display = "block";
+      });
+    </script>
+  </body>
+</html>
